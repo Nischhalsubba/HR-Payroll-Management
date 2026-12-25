@@ -12,6 +12,10 @@
 
 </div>
 
+![AtlasHR — HR Payroll Management](https://raw.githubusercontent.com/Nischhalsubba/Nischhalsubba/main/assets/card-hr-payroll-management.png)
+
+**Role:** Product design & front-end implementation — Nischhal Raj Subba, Freelance Lead Product Designer · **Status:** Live demo · [Open demo](https://hr-payroll-management-orcin.vercel.app)
+
 ## Overview
 
 **HR Payroll Management** is documented as an operations system rather than just a collection of screens. The project map shows how employees, HR/admin users, business rules, records, permissions, and payroll outcomes relate to one another.
